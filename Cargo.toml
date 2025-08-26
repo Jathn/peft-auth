@@ -1,0 +1,9 @@
+[workspace]
+members = ["auth-core", "client", "server"]
+
+[workspace.dependencies]
+sha2 = "0.10"
+hmac = "0.12"
+hkdf = "0.12"
+hex = "0.4"
+rand = "0.9.2"
